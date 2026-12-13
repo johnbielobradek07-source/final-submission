@@ -1,0 +1,6 @@
+﻿Build started at 10:00 PM...
+1>------ Build started: Project: Week 2, Configuration: Debug x64 ------
+1>  w2p5.cpp
+1>  Week 2.vcxproj -> C:\Users\johnb\source\repos\Week 2\x64\Debug\Week 2.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 10:00 PM and took 01.400 seconds ==========
